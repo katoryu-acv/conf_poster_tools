@@ -1,0 +1,13 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+preview_page_*.png
+*_split_2pages.pdf
+*_A0x2_split*.pdf
+
+*.bag
+*.db3
+*.mcap
+*.mp4
+*.zip
